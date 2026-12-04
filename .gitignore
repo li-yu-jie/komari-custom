@@ -11,3 +11,7 @@ src/
 komari-linux-*
 komari-dl/bin/
 .DS_Store
+
+.git-old/
+.git-sha1/
+.git-sha256/
