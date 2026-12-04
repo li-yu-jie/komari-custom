@@ -1,0 +1,21 @@
+services:
+  komari-dl:
+    build: .
+    container_name: komari-dl
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      AGENT_VERSION: "1.6.20"        # 默认编译/下载的 agent 版本
+      # TRY_OFFICIAL: "0"            # 服务器访问不了 GitHub 时设为 0，跳过官方预编译直接本地编译
+      # PREBUILD: "linux/amd64,windows/amd64"  # 启动后后台预热的架构，留空则完全按需
+      # PUBLIC_BASE: "http://你的域名:8080"     # 可选；不填时脚本内下载地址自动取当前访问地址
+    volumes:
+      - ./data:/data                 # 脚本模板、编译缓存、静态文件
+      - ./src:/src                   # komari-agent 源码（首次编译时自动克隆）
+      - komari-gomod:/go/pkg/mod     # Go 依赖缓存，避免每次重新下载
+      - komari-gobuild:/root/.cache/go-build
+
+volumes:
+  komari-gomod:
+  komari-gobuild:

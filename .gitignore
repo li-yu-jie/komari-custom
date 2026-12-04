@@ -1,0 +1,13 @@
+node_modules/
+dist/
+web-dist/
+.tools/
+data/
+src/
+*.tar
+*.tar.gz
+*.zip
+*.exe
+komari-linux-*
+komari-dl/bin/
+.DS_Store

@@ -1,0 +1,243 @@
+diff --git a/src/i18n/locales/en.json b/src/i18n/locales/en.json
+index 04f80c2..84c970a 100644
+--- a/src/i18n/locales/en.json
++++ b/src/i18n/locales/en.json
+@@ -1663,6 +1663,8 @@
+       "private_site_description": "Set the site to private. Once enabled, data can only be accessed after logging in.",
+       "script_domain": "Agent connection address",
+       "script_domain_description": "Define the connection address for the installation script panel, convenient for users with multiple domains, and will not affect access to other domains. Leave empty to use the current domain.",
++      "base_scripts_url": "Agent download URL",
++      "base_scripts_url_description": "Base URL used to download the install script and Agent in one-click deploy commands. Leave empty for the official GitHub URL, or set it to your own distribution service, e.g. http://example.com:8080",
+       "send_ip_addr_to_guest": "Show partial IP address to guests",
+       "send_ip_addr_to_guest_description": "Under non-logged-in conditions, partial IP address information can be viewed through common:getNodes, in the form of 9.*.*.* / fe80:*:*:*:*:*:*:*. Used for displaying IP in some themes.",
+       "ssrf_protection_enabled": "Enable SSRF protection",
+diff --git a/src/i18n/locales/id_ID.json b/src/i18n/locales/id_ID.json
+index 7c1ce91..2ff3d94 100644
+--- a/src/i18n/locales/id_ID.json
++++ b/src/i18n/locales/id_ID.json
+@@ -1662,6 +1662,8 @@
+       "private_site": "Situs Privat",
+       "private_site_description": "Jadikan situs privat. Setelah diaktifkan, data hanya dapat diakses setelah login.",
+       "script_domain": "Alamat koneksi Agen",
++      "base_scripts_url": "URL unduhan Agent",
++      "base_scripts_url_description": "URL dasar untuk mengunduh skrip instalasi dan Agent pada perintah deploy sekali klik. Kosongkan untuk menggunakan URL GitHub resmi, atau isi dengan layanan distribusi Anda sendiri, misalnya http://example.com:8080",
+       "script_domain_description": "Tentukan alamat koneksi panel untuk skrip instalasi, memudahkan pengguna dengan beberapa domain, dan tidak akan mempengaruhi akses domain lain. Biarkan kosong untuk menggunakan domain saat ini.",
+       "send_ip_addr_to_guest": "Tampilkan sebagian alamat IP kepada pengunjung",
+       "send_ip_addr_to_guest_description": "Dalam keadaan tidak login, sebagian informasi alamat IP dapat dilihat melalui common:getNodes, berbentuk 9.*.*.* / fe80:*:*:*:*:*:*:*. Digunakan untuk menampilkan IP pada beberapa tema.",
+diff --git a/src/i18n/locales/ja_JP.json b/src/i18n/locales/ja_JP.json
+index 076223b..5cb0a5e 100644
+--- a/src/i18n/locales/ja_JP.json
++++ b/src/i18n/locales/ja_JP.json
+@@ -1662,6 +1662,8 @@
+       "private_site": "プライベートサイト",
+       "private_site_description": "サイトをプライベートに設定し、オンにするとデータはログイン後にのみ取得できます。",
+       "script_domain": "エージェント接続アドレス",
++      "base_scripts_url": "Agent ダウンロードアドレス",
++      "base_scripts_url_description": "ワンクリックデプロイコマンドでインストールスクリプトと Agent のダウンロードに使用するベース URL。空白の場合は公式 GitHub アドレスを使用し、独自の配布サービス（例: http://example.com:8080）を設定できます。",
+       "script_domain_description": "インストールスクリプトの接続アドレスを定義します。複数のドメインのユーザーに便利で、他のドメインのアクセスには影響しません。空白の場合は現在のドメインを使用します。",
+       "send_ip_addr_to_guest": "ゲストに一部のIPアドレスを表示",
+       "send_ip_addr_to_guest_description": "未ログインの場合、common:getNodesを通じて一部のIPアドレス情報を確認できます。形式は9.*.*.* / fe80:*:*:*:*:*:*:*です。特定のテーマでIPを表示するために使用されます。",
+diff --git a/src/i18n/locales/zh_CN.json b/src/i18n/locales/zh_CN.json
+index a097138..c572d62 100644
+--- a/src/i18n/locales/zh_CN.json
++++ b/src/i18n/locales/zh_CN.json
+@@ -1663,6 +1663,8 @@
+       "private_site_description": "将站点设置为私有，开启后数据都需要登陆后才能获取。",
+       "script_domain": "Agent 连接地址",
+       "script_domain_description": "为安装脚本定义面板的连接地址，方便多个域名的用户，并不会影响其他域名的访问。留空使用当前域名。",
++      "base_scripts_url": "Agent 下载地址",
++      "base_scripts_url_description": "一键部署指令中安装脚本与 Agent 的下载地址。留空使用官方 GitHub 地址；填写自建分发服务地址后，生成的指令将直接从该地址下载，例如 http://example.com:8080",
+       "send_ip_addr_to_guest": "向访客显示部分IP地址",
+       "send_ip_addr_to_guest_description": "未登录的情况下可以通过 common:getNodes 查看部分IP地址信息，形如 9.*.*.* / fe80:*:*:*:*:*:*:*。用于部分主题展示IP。",
+       "ssrf_protection_enabled": "启用 SSRF 防护",
+diff --git a/src/i18n/locales/zh_TW.json b/src/i18n/locales/zh_TW.json
+index 629525d..b061652 100644
+--- a/src/i18n/locales/zh_TW.json
++++ b/src/i18n/locales/zh_TW.json
+@@ -1663,6 +1663,8 @@
+       "private_site_description": "將站點設定為私有，開啟後資料都需要登陸後才能獲取。",
+       "script_domain": "Agent 連線地址",
+       "script_domain_description": "為安裝指令碼定義面板的連線地址，方便多個域名的使用者，並不會影響其他域名的訪問。留空使用當前域名。",
++      "base_scripts_url": "Agent 下載地址",
++      "base_scripts_url_description": "一鍵部署指令中安裝腳本與 Agent 的下載地址。留空使用官方 GitHub 地址；填寫自建分發服務地址後，生成的指令將直接從該地址下載，例如 http://example.com:8080",
+       "send_ip_addr_to_guest": "向訪客顯示部分IP地址",
+       "send_ip_addr_to_guest_description": "未登入的情況下可以透過 common:getNodes 檢視部分IP地址資訊，形如 9.*.*.* / fe80:*:*:*:*:*:*:*。用於部分主題展示IP。",
+       "ssrf_protection_enabled": "啟用 SSRF 防護",
+diff --git a/src/pages/admin/servers/AutoDiscoverySection.tsx b/src/pages/admin/servers/AutoDiscoverySection.tsx
+index 970e922..89d5da5 100644
+--- a/src/pages/admin/servers/AutoDiscoverySection.tsx
++++ b/src/pages/admin/servers/AutoDiscoverySection.tsx
+@@ -32,6 +32,7 @@ const AutoDiscoverySection = ({
+   const generateCommand = () =>
+     buildInstallCommand(installState, {
+       scriptDomain: settings?.script_domain,
++      baseScriptsUrl: settings?.base_scripts_url,
+       identityArgs: ["--auto-discovery", adKey],
+       persistAutoDiscovery: true,
+     });
+diff --git a/src/pages/admin/servers/GenerateCommandButton.tsx b/src/pages/admin/servers/GenerateCommandButton.tsx
+index 5f5d239..f98c54a 100644
+--- a/src/pages/admin/servers/GenerateCommandButton.tsx
++++ b/src/pages/admin/servers/GenerateCommandButton.tsx
+@@ -22,6 +22,7 @@ export default function GenerateCommandButton({
+   const generateCommand = () =>
+     buildInstallCommand(installState, {
+       scriptDomain: settings.script_domain,
++      baseScriptsUrl: settings.base_scripts_url,
+       identityArgs: ["-t", node.token || ""],
+     });
+ 
+diff --git a/src/pages/admin/servers/installCommand.ts b/src/pages/admin/servers/installCommand.ts
+index 95225c3..9578750 100644
+--- a/src/pages/admin/servers/installCommand.ts
++++ b/src/pages/admin/servers/installCommand.ts
+@@ -2,9 +2,15 @@ import { quotePowerShellArg, quoteShellArg, quoteShellArgs } from "@/utils/shell
+ import { toast } from "sonner";
+ import type { InstallOptionsState } from "./useInstallOptions";
+ 
++/** 官方安装脚本地址（设置里的 base_scripts_url 留空时使用） */
++export const DEFAULT_AGENT_SCRIPTS_BASE =
++  "https://raw.githubusercontent.com/komari-monitor/komari-agent/refs/heads/main";
++
+ export interface InstallCommandTarget {
+   /** 设置里的脚本域名，为空时使用当前站点地址 */
+   scriptDomain?: string;
++  /** 设置里的 Agent 下载地址（base_scripts_url），留空使用官方 GitHub 地址 */
++  baseScriptsUrl?: string;
+   /** 身份参数：一键部署为 ["-t", token]，自动发现为 ["--auto-discovery", key] */
+   identityArgs: string[];
+   /** Docker 指令是否挂载自动发现的身份文件（仅自动发现） */
+@@ -14,7 +20,7 @@ export interface InstallCommandTarget {
+ /** 生成 Agent 安装指令（自动发现与一键部署共用） */
+ export function buildInstallCommand(
+   state: InstallOptionsState,
+-  { scriptDomain, identityArgs, persistAutoDiscovery = false }: InstallCommandTarget
++  { scriptDomain, baseScriptsUrl, identityArgs, persistAutoDiscovery = false }: InstallCommandTarget
+ ): string {
+   const {
+     selectedPlatform,
+@@ -116,40 +122,62 @@ export function buildInstallCommand(
+   if (selectedPlatform === "windows") {
+     scriptFile = "install.ps1";
+   }
+-  let scriptUrl = `https://raw.githubusercontent.com/komari-monitor/komari-agent/refs/heads/main/${scriptFile}`;
+-  if (enableGhproxy && ghproxy) {
+-    scriptUrl = scriptUrl.slice(8); // 去掉 https://
+-    if (ghproxy.endsWith("/")) {
+-      scriptUrl = `${ghproxy}${scriptUrl}`;
+-    } else {
+-      scriptUrl = `${ghproxy}/${scriptUrl}`;
+-    }
+-    if (!scriptUrl.startsWith("http")) {
+-      scriptUrl = `http://${scriptUrl}`;
++  // 自定义 Agent 下载地址优先：设置后脚本直接从该地址获取，不再套用 GitHub 代理
++  const customScriptsBase = (baseScriptsUrl || "").trim().replace(/\/+$/, "");
++  let scriptUrl = "";
++  if (customScriptsBase) {
++    const normalizedBase = customScriptsBase.startsWith("http")
++      ? customScriptsBase
++      : `http://${customScriptsBase}`;
++    scriptUrl = `${normalizedBase}/${scriptFile}`;
++  } else {
++    scriptUrl = `${DEFAULT_AGENT_SCRIPTS_BASE}/${scriptFile}`;
++    if (enableGhproxy && ghproxy) {
++      scriptUrl = scriptUrl.slice(8); // 去掉 https://
++      if (ghproxy.endsWith("/")) {
++        scriptUrl = `${ghproxy}${scriptUrl}`;
++      } else {
++        scriptUrl = `${ghproxy}/${scriptUrl}`;
++      }
++      if (!scriptUrl.startsWith("http")) {
++        scriptUrl = `http://${scriptUrl}`;
++      }
+     }
+   }
+ 
+   let finalCommand = "";
++  // 自签 HTTPS 场景：勾选「忽略不安全证书」后，安装脚本本身的下载也一并忽略证书校验
++  const insecureDownload =
++    installOptions.ignoreUnsafeCert && scriptUrl.startsWith("https://");
+   switch (selectedPlatform) {
+     case "linux":
+       finalCommand =
+-        `wget -qO- ${quoteShellArg(scriptUrl)} | sudo bash -s -- ` +
++        `wget ${insecureDownload ? "--no-check-certificate " : ""}-qO- ${quoteShellArg(scriptUrl)} | sudo bash -s -- ` +
+         quoteShellArgs(args);
+       break;
+-    case "windows":
++    case "windows": {
++      const invokeScript =
++        `& '.\\install.ps1'` +
++        args.map((arg) => ` ${quotePowerShellArg(arg)}`).join("");
++      // 证书忽略使用 C# 回调（PowerShell 脚本块回调在后台线程会失败），保持官方 iwr 指令形式，不依赖 curl.exe
++      const certPrefix = insecureDownload
++        ? "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; " +
++          "Add-Type -TypeDefinition 'using System.Net; using System.Net.Security; using System.Security.Cryptography.X509Certificates; public class TrustAll { public static bool V(object s, X509Certificate c, X509Chain h, SslPolicyErrors e){ return true; } public static void Enable(){ ServicePointManager.ServerCertificateValidationCallback = new RemoteCertificateValidationCallback(TrustAll.V); } }'; " +
++          "[TrustAll]::Enable(); "
++        : "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; ";
+       finalCommand =
+         `powershell.exe -NoProfile -ExecutionPolicy Bypass -Command ` +
+-        `"iwr ${quotePowerShellArg(scriptUrl)}` +
+-        ` -UseBasicParsing -OutFile 'install.ps1'; &` +
+-        ` '.\\install.ps1'`;
+-      args.forEach((arg) => {
+-        finalCommand += ` ${quotePowerShellArg(arg)}`;
+-      });
+-      finalCommand += `"`;
++        `"` +
++        certPrefix +
++        `iwr ${quotePowerShellArg(scriptUrl)}` +
++        ` -UseBasicParsing -OutFile 'install.ps1'; ` +
++        invokeScript +
++        `"`;
+       break;
++    }
+     case "macos":
+       finalCommand =
+-        `zsh <(curl -sL ${quoteShellArg(scriptUrl)}) ` +
++        `zsh <(curl ${insecureDownload ? "-k " : ""}-sL ${quoteShellArg(scriptUrl)}) ` +
+         quoteShellArgs(args);
+       break;
+     case "docker": {
+diff --git a/src/pages/admin/servers/types.ts b/src/pages/admin/servers/types.ts
+index 34daf6b..190af98 100644
+--- a/src/pages/admin/servers/types.ts
++++ b/src/pages/admin/servers/types.ts
+@@ -22,10 +22,10 @@ export type InstallOptions = {
+ export const DEFAULT_INSTALL_OPTIONS: InstallOptions = {
+   disableWebSsh: false,
+   disableAutoUpdate: false,
+-  ignoreUnsafeCert: false,
+-  memoryIncludeCache: false,
+-  getIpAddrFromNic: false,
+-  enableGpu: false,
++  ignoreUnsafeCert: true,
++  memoryIncludeCache: true,
++  getIpAddrFromNic: true,
++  enableGpu: true,
+   ghproxy: "",
+   dir: "",
+   serviceName: "",
+diff --git a/src/pages/admin/settings/site.tsx b/src/pages/admin/settings/site.tsx
+index c444dd9..44f19bf 100644
+--- a/src/pages/admin/settings/site.tsx
++++ b/src/pages/admin/settings/site.tsx
+@@ -176,6 +176,18 @@ export default function SiteSettings() {
+           await saveSettings({ script_domain: data }, t);
+         }}
+       />
++      <SettingCardShortTextInput
++        title={t("settings.site.base_scripts_url", "Agent 下载地址")}
++        description={t(
++          "settings.site.base_scripts_url_description",
++          "一键部署指令中安装脚本与 Agent 的下载地址。留空使用官方 GitHub 地址；填写自建分发服务地址后，生成的指令将直接从该地址下载，例如 http://example.com:8080",
++        )}
++        placeholder="https://raw.githubusercontent.com/komari-monitor/komari-agent/refs/heads/main"
++        defaultValue={settings.base_scripts_url || ""}
++        OnSave={async (data) => {
++          await saveSettings({ base_scripts_url: data }, t);
++        }}
++      />
+       <SettingCardLabel>{t("settings.site.private_site")}</SettingCardLabel>
+       <SettingCardSwitch
+         title={t("settings.site.private_site")}
