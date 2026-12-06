@@ -1,8 +1,8 @@
 diff --git a/src/i18n/locales/en.json b/src/i18n/locales/en.json
-index 04f80c2..84c970a 100644
+index 4b1dad6..7a24176 100644
 --- a/src/i18n/locales/en.json
 +++ b/src/i18n/locales/en.json
-@@ -1663,6 +1663,8 @@
+@@ -1478,6 +1478,8 @@
        "private_site_description": "Set the site to private. Once enabled, data can only be accessed after logging in.",
        "script_domain": "Agent connection address",
        "script_domain_description": "Define the connection address for the installation script panel, convenient for users with multiple domains, and will not affect access to other domains. Leave empty to use the current domain.",
@@ -12,10 +12,10 @@ index 04f80c2..84c970a 100644
        "send_ip_addr_to_guest_description": "Under non-logged-in conditions, partial IP address information can be viewed through common:getNodes, in the form of 9.*.*.* / fe80:*:*:*:*:*:*:*. Used for displaying IP in some themes.",
        "ssrf_protection_enabled": "Enable SSRF protection",
 diff --git a/src/i18n/locales/id_ID.json b/src/i18n/locales/id_ID.json
-index 7c1ce91..2ff3d94 100644
+index d17095d..27c0305 100644
 --- a/src/i18n/locales/id_ID.json
 +++ b/src/i18n/locales/id_ID.json
-@@ -1662,6 +1662,8 @@
+@@ -1477,6 +1477,8 @@
        "private_site": "Situs Privat",
        "private_site_description": "Jadikan situs privat. Setelah diaktifkan, data hanya dapat diakses setelah login.",
        "script_domain": "Alamat koneksi Agen",
@@ -25,10 +25,10 @@ index 7c1ce91..2ff3d94 100644
        "send_ip_addr_to_guest": "Tampilkan sebagian alamat IP kepada pengunjung",
        "send_ip_addr_to_guest_description": "Dalam keadaan tidak login, sebagian informasi alamat IP dapat dilihat melalui common:getNodes, berbentuk 9.*.*.* / fe80:*:*:*:*:*:*:*. Digunakan untuk menampilkan IP pada beberapa tema.",
 diff --git a/src/i18n/locales/ja_JP.json b/src/i18n/locales/ja_JP.json
-index 076223b..5cb0a5e 100644
+index f1b6bc6..a89d379 100644
 --- a/src/i18n/locales/ja_JP.json
 +++ b/src/i18n/locales/ja_JP.json
-@@ -1662,6 +1662,8 @@
+@@ -1477,6 +1477,8 @@
        "private_site": "プライベートサイト",
        "private_site_description": "サイトをプライベートに設定し、オンにするとデータはログイン後にのみ取得できます。",
        "script_domain": "エージェント接続アドレス",
@@ -38,10 +38,10 @@ index 076223b..5cb0a5e 100644
        "send_ip_addr_to_guest": "ゲストに一部のIPアドレスを表示",
        "send_ip_addr_to_guest_description": "未ログインの場合、common:getNodesを通じて一部のIPアドレス情報を確認できます。形式は9.*.*.* / fe80:*:*:*:*:*:*:*です。特定のテーマでIPを表示するために使用されます。",
 diff --git a/src/i18n/locales/zh_CN.json b/src/i18n/locales/zh_CN.json
-index a097138..c572d62 100644
+index eae045d..74eae6c 100644
 --- a/src/i18n/locales/zh_CN.json
 +++ b/src/i18n/locales/zh_CN.json
-@@ -1663,6 +1663,8 @@
+@@ -1478,6 +1478,8 @@
        "private_site_description": "将站点设置为私有，开启后数据都需要登陆后才能获取。",
        "script_domain": "Agent 连接地址",
        "script_domain_description": "为安装脚本定义面板的连接地址，方便多个域名的用户，并不会影响其他域名的访问。留空使用当前域名。",
@@ -51,10 +51,10 @@ index a097138..c572d62 100644
        "send_ip_addr_to_guest_description": "未登录的情况下可以通过 common:getNodes 查看部分IP地址信息，形如 9.*.*.* / fe80:*:*:*:*:*:*:*。用于部分主题展示IP。",
        "ssrf_protection_enabled": "启用 SSRF 防护",
 diff --git a/src/i18n/locales/zh_TW.json b/src/i18n/locales/zh_TW.json
-index 629525d..b061652 100644
+index 9a29120..e8df8d7 100644
 --- a/src/i18n/locales/zh_TW.json
 +++ b/src/i18n/locales/zh_TW.json
-@@ -1663,6 +1663,8 @@
+@@ -1478,6 +1478,8 @@
        "private_site_description": "將站點設定為私有，開啟後資料都需要登陸後才能獲取。",
        "script_domain": "Agent 連線地址",
        "script_domain_description": "為安裝指令碼定義面板的連線地址，方便多個域名的使用者，並不會影響其他域名的訪問。留空使用當前域名。",
